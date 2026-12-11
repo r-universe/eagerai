@@ -5,6 +5,3 @@
 [submodule "fastai"]
 	path = fastai
 	url = https://github.com/eagerai/fastai
-[submodule "tfaddons"]
-	path = tfaddons
-	url = https://github.com/eagerai/tfaddons
